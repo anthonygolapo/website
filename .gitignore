@@ -2,6 +2,7 @@ node_modules/
 .next/
 .open-next/
 .vinext/
+dist/
 public/index.html
 public/styles.css
 public/script.js
