@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.open-next/
+.vinext/
+public/index.html
+public/styles.css
+public/script.js
+public/assets/
+*.log
